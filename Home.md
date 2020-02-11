@@ -1,4 +1,12 @@
 
+# Dicionários
+
+- Hoasis
+- Wikidicionario
+
+- https://www.dicio.com.br/ (secundário)
+
+
 # Referências
 
 1. Foma e transducers : http://clt.gu.se/sites/clt.gu.se/files/mkp/clttutorial.pdf
