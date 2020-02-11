@@ -10,6 +10,13 @@ Os seguintes dicionários usamos como referências, seguindo a ordem de preferê
 - https://pt.wiktionary.org/
 - https://www.dicio.com.br/
 
+# Publicações
+
+1. Alencar, Leonel Figueiredo de, Bruno Cuconato, and Alexandre Rademaker. 2018. “MorphoBR: An Open Source Large-Coverage Full-Form Lexicon for Morphological Analysis of Portuguese.” Texto Livre: Linguagem e Tecnologia 11 (3): 1–25. Ver http://arademaker.github.io/bibliography/texto-livre-2018.html
+
+2. Expansão do MorphoBr através da modelagem computacional de processos de formação de palavras em português, Hélio Leonam Barroso Silva, 2019. Ver http://www.repositorio.ufc.br/handle/riufc/47136
+
+
 # Referências
 
 1. Foma e transducers : http://clt.gu.se/sites/clt.gu.se/files/mkp/clttutorial.pdf
