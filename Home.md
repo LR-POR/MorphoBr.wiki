@@ -1,11 +1,18 @@
 
 # Dicionários
 
-- Hoasis
-- Wikidicionario
+Os seguintes dicionários usamos como referências:
 
-- https://www.dicio.com.br/ (secundário)
 
+- https://houaiss.uol.com.br/ (online é pago)
+- https://dicionario.priberam.org/
+- http://michaelis.uol.com.br/
+- https://www.infopedia.pt/dicionarios/lingua-portuguesa/
+- https://pt.wiktionary.org/
+
+## Secundário
+
+- https://www.dicio.com.br/
 
 # Referências
 
