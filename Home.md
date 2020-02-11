@@ -1,17 +1,13 @@
 
 # Dicionários
 
-Os seguintes dicionários usamos como referências:
-
+Os seguintes dicionários usamos como referências, seguindo a ordem de preferência em que são listados abaixo:
 
 - https://houaiss.uol.com.br/ (online é pago)
-- https://dicionario.priberam.org/
 - http://michaelis.uol.com.br/
+- https://dicionario.priberam.org/
 - https://www.infopedia.pt/dicionarios/lingua-portuguesa/
 - https://pt.wiktionary.org/
-
-## Secundário
-
 - https://www.dicio.com.br/
 
 # Referências
