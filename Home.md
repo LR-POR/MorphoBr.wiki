@@ -5,6 +5,8 @@ Os seguintes dicionários usamos como referências, seguindo a ordem de preferê
 
 - https://houaiss.uol.com.br/ (online é pago)
 - http://michaelis.uol.com.br/
+- http://www.aulete.com.br/
+- https://dicionario-aberto.net/
 - https://dicionario.priberam.org/
 - https://www.infopedia.pt/dicionarios/lingua-portuguesa/
 - https://pt.wiktionary.org/
