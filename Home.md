@@ -11,7 +11,8 @@ Os seguintes dicionários usamos como referências, seguindo a ordem de preferê
 - https://www.infopedia.pt/dicionarios/lingua-portuguesa/
 - https://pt.wiktionary.org/
 - https://www.dicio.com.br/
-- http://www.portaldalinguaportuguesa.org/simplesearch.php?action=lemma&lemma=3917&highlight=%5Ebento$
+- http://www.portaldalinguaportuguesa.org
+- https://www.academia.org.br/nossa-lingua/busca-no-vocabulario
 
 # Publicações
 
