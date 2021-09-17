@@ -3,16 +3,16 @@
 
 Os seguintes dicionários usamos como referências, seguindo a ordem de preferência em que são listados abaixo:
 
-- https://houaiss.uol.com.br/ (online é pago)
-- http://michaelis.uol.com.br/
-- http://www.aulete.com.br/
-- https://dicionario-aberto.net/
-- https://dicionario.priberam.org/
-- https://www.infopedia.pt/dicionarios/lingua-portuguesa/
-- https://pt.wiktionary.org/
-- https://www.dicio.com.br/
 - http://www.portaldalinguaportuguesa.org
 - https://www.academia.org.br/nossa-lingua/busca-no-vocabulario
+- https://pt.wiktionary.org/
+- http://michaelis.uol.com.br/
+- https://dicionario.priberam.org/
+- https://houaiss.uol.com.br/ (online é pago, por isso prioridade baixa)
+- http://www.aulete.com.br/
+- https://dicionario-aberto.net/
+- https://www.infopedia.pt/dicionarios/lingua-portuguesa/
+- https://www.dicio.com.br/
 
 # Publicações
 
